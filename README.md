@@ -1,7 +1,4 @@
-# Bu kod senin için otomatik README.md dosyası oluşturur.
-# Çalıştırınca dosya dosyalar kısmına gelecek veya inecek.
-
-icerik = """# PoseGen Dynamics: Derin Öğrenme ile Biyomekanik Hareket Sentezi
+PoseGen Dynamics: Derin Öğrenme ile Biyomekanik Hareket Sentezi
 
 Bu proje, kısıtlı optik hareket yakalama (Mocap) verilerini kullanarak, derin öğrenme yöntemleriyle (VAE ve GAN) biyomekanik olarak tutarlı sentetik zıplama hareketleri üretmeyi ve analiz etmeyi amaçlamaktadır.
 
